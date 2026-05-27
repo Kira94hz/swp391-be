@@ -1,10 +1,14 @@
-#Xin chào anh em SWP391
+\#Xin chào anh em SWP391
 ##Dự án: XXX
 
 ### Tech stack
+
 * BE: Spring Boot
 * FE: React mãi đỉnh
 
-### Connect us via 
+### Screen-shots
+![Trang chủ](https://github.com/Kira94hz/swp391-be/blob/main/screen-shots/congnghe.jpg)
+### Connect us via Kira94
 
-#### &#169; 2006 kira94
+#### © 2006 kira94
+
